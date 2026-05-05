@@ -1,6 +1,6 @@
 # 📦 API Sistema de Endereços e Entregas
 
-Uma API RESTful desenvolvida em Spring Boot para o gerenciamento de endereços residenciais e controle de entregas. Este projeto foi desenvolvido como parte das atividades da FIAP.
+Uma API RESTful desenvolvida em Spring Boot para o gerenciamento de comidas e controle de entregas. Este projeto foi desenvolvido como parte das atividades da FIAP.
 
 ## 🛠️ Tecnologias Utilizadas
 
